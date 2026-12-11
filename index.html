@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e1014"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>Notepad</title></head><body>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1f1f1f"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>Notepad</title></head><body>
 <div id="app">
 <aside id="side"><div class="brand"><i class="logo"></i>Notepad</div><nav id="nav"></nav><div class="sec">Labels</div><nav id="labels"></nav><div class="grow"></div><button class="nav" id="setBtn"><i data-ic="settings"></i><span>Settings</span></button></aside>
 <div id="scrim"></div>
 <main>
-<header class="top"><button class="ib" id="menuBtn" data-ic="menu" aria-label="Menu"></button><input id="q" type="search" placeholder="Search notes" autocomplete="off"><button class="ib" id="layoutBtn" aria-label="Toggle layout"></button><select id="sort" aria-label="Sort notes"><option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></header>
+<header class="top"><label class="sbar"><i data-ic="search"></i><input id="q" type="search" placeholder="Search anything..." autocomplete="off"></label><button class="savebtn" id="saveBtn" data-ic="bookmark" aria-label="Saved notes" title="Saved notes"></button></header>
 <div class="vt" id="vt"></div><div class="grid" id="grid"></div><div id="empty"></div>
 </main>
 </div>
