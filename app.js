@@ -51,7 +51,7 @@ async function commit(n=st.cur){if(!n)return;dirtyF=0;n.title=$('#ti').value.tri
  const empty=!n.title&&!n.text&&!n.items.some(i=>i.t.trim())&&!n.media.length&&!/<img/.test(n.html);
  if(empty&&!st.notes.includes(n))return;if(!st.notes.includes(n))st.notes.push(n);
  await save(n);$('#ss').textContent='Saved';paint()}
-function paint(){const n=st.cur;if(!n)return;$('#ed .panel').style.background=`var(--n${n.color})`;$('#bp').classList.toggle('on',!!n.pinned);$('#bf').classList.toggle('on',!!n.fav);$('#dt').textContent=`Created ${fd(n.created)} · Edited ${fd(n.updated)}`}
+function paint(){const n=st.cur;if(!n)return;$('#ed .panel').style.background=`var(--n${n.color})`;$('#bp').classList.toggle('on',!!n.pinned);$('#bf').classList.toggle('on',!!n.fav)}
 function openEd(n,isNew,fn){st.cur=n;st.isNew=isNew;Ed.sel=null;$('#ti').value=n.title;$('#body').innerHTML=n.html;renderCL();renderMedia();renderLabels();paint();Ed.stats();$('#ss').textContent=isNew?'New note':'Saved';$('#ed').classList.add('on');$('.ec').scrollTop=0;layer(closeEd);fn&&fn()}
 function closeEd(){clearTimeout(tmr);const n=st.cur;$('#ed').classList.remove('on');$('#imgbar').classList.remove('on');if(!n)return;n.items=n.items.filter(i=>i.t.trim());const p=dirtyF?commit(n):Promise.resolve();st.cur=null;p.then(render)}
 function renderCL(){const n=st.cur;$('#cl').innerHTML=n.items.length?n.items.map((it,i)=>`<div class="ci ${it.d?'d':''}"><input type="checkbox" data-k="${i}" ${it.d?'checked':''} aria-label="Done"><input class="ct" data-t="${i}" value="${esc(it.t)}" placeholder="List item"><button data-m="up" data-i="${i}" aria-label="Move up">${ic('up')}</button><button data-m="dn" data-i="${i}" aria-label="Move down">${ic('down')}</button><button data-m="rm" data-i="${i}" aria-label="Delete item">${ic('close')}</button></div>`).join('')+'<div class="ci"><span class="plus">+</span><input id="newi" placeholder="Add item"></div>':''}
@@ -104,6 +104,8 @@ function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.
  $('#bkImp').onclick=()=>$('#bkIn').click();
  $('#bkIn').onchange=async e=>{try{const c=await restore(await e.target.files[0].text());await load();toast(`Imported ${c} notes`)}catch(x){toast('That file is not a Notepad backup')}e.target.value=''};
  $('#lf').onsubmit=async e=>{e.preventDefault();if(await hash($('#lp').value)==S.get('pin')){$('#lock').classList.remove('on');$('#lp').value='';$('#le').textContent=''}else $('#le').textContent='Wrong PIN. Try again.'};
+ let sx=0,sy=0;document.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+ document.addEventListener('touchend',e=>{if(innerWidth>=900)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx)*.6)return;const o=$('#side').classList.contains('open');if(o&&dx<0)back();else if(!o&&dx>0&&!layers.length)$('#menuBtn').click()},{passive:true});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&st.cur&&dirtyF)commit()});
  if(S.get('pin'))$('#lock').classList.add('on');
  await DB.open();navigator.storage&&navigator.storage.persist&&navigator.storage.persist();await load()
