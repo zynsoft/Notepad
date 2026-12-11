@@ -1,11 +1,11 @@
-const P={search:'M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4.2-4.2',bookmark:'M7 3.5h10a1 1 0 011 1V20.5l-6-4.2-6 4.2V4.5a1 1 0 011-1z',menu:'M4 6h16M4 12h16M4 18h16',grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',list:'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01',plus:'M12 5v14M5 12h14',pin:'M12 17v5M9 3h6l-1 7 3 3H7l3-3z',star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z',archive:'M3 5h18v4H3zM5 9v10h14V9M10 13h4',trash:'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',restore:'M3 12a9 9 0 109-9M3 4v5h5',more:'M12 5h.01M12 12h.01M12 19h.01',back:'M15 5l-7 7 7 7',image:'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01',draw:'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3',mic:'M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4',check:'M4 5h4v4H4zM4 15h4v4H4zM12 7h8M12 17h8',text:'M5 6V4h14v2M12 4v16M9 20h6',palette:'M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 004-4c0-5-4.5-10-9-10zM8 11h.01M12 8h.01M16 11h.01',settings:'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2',close:'M6 6l12 12M18 6L6 18',note:'M6 3h9l4 4v14H6zM9 12h7M9 16h7',tag:'M3 12V3h9l9 9-9 9z',up:'M6 15l6-6 6 6',down:'M6 9l6 6 6-6',link:'M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1',table:'M4 5h16v14H4zM4 10h16M4 15h16M10 5v14',al:'M4 6h16M4 10h10M4 14h16M4 18h10',ac:'M4 6h16M7 10h10M4 14h16M7 18h10',ar:'M4 6h16M10 10h10M4 14h16M10 18h10',aj:'M4 6h16M4 10h16M4 14h16M4 18h16',clear:'M5 5l14 14M9 4h10M13 4l-4 16M7 20h6'};
+const P={menu2:'M5 9h14M8 15h8',home:'M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 01-.5.5h-5v-6h-6v6H4a.5.5 0 01-.5-.5z',todo:'M10 6.5h10M10 12h10M10 17.5h10M3.5 6.5l1.5 1.5 2.5-3M3.5 12l1.5 1.5 2.5-3M3.5 17.5l1.5 1.5 2.5-3',search:'M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4.2-4.2',bookmark:'M7 3.5h10a1 1 0 011 1V20.5l-6-4.2-6 4.2V4.5a1 1 0 011-1z',menu:'M4 6h16M4 12h16M4 18h16',grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',list:'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01',plus:'M12 5v14M5 12h14',pin:'M12 17v5M9 3h6l-1 7 3 3H7l3-3z',star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z',archive:'M3 5h18v4H3zM5 9v10h14V9M10 13h4',trash:'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',restore:'M3 12a9 9 0 109-9M3 4v5h5',more:'M12 5h.01M12 12h.01M12 19h.01',back:'M15 5l-7 7 7 7',image:'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01',draw:'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3',mic:'M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4',check:'M4 5h4v4H4zM4 15h4v4H4zM12 7h8M12 17h8',text:'M5 6V4h14v2M12 4v16M9 20h6',palette:'M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 004-4c0-5-4.5-10-9-10zM8 11h.01M12 8h.01M16 11h.01',settings:'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2',close:'M6 6l12 12M18 6L6 18',note:'M6 3h9l4 4v14H6zM9 12h7M9 16h7',tag:'M3 12V3h9l9 9-9 9z',up:'M6 15l6-6 6 6',down:'M6 9l6 6 6-6',link:'M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1',table:'M4 5h16v14H4zM4 10h16M4 15h16M10 5v14',al:'M4 6h16M4 10h10M4 14h16M4 18h10',ac:'M4 6h16M7 10h10M4 14h16M7 18h10',ar:'M4 6h16M10 10h10M4 14h16M10 18h10',aj:'M4 6h16M4 10h16M4 14h16M4 18h16',clear:'M5 5l14 14M9 4h10M13 4l-4 16M7 20h6'};
 const ic=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n]}"/></svg>`;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const fd=d=>new Date(d).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
 const txt=h=>(new DOMParser().parseFromString(h||'','text/html').body.textContent||'').replace(/\s+/g,' ').trim();
 const st={view:'notes',q:'',notes:[],cur:null,isNew:0};
-const TT={notes:'Notes',fav:'Favorites',arch:'Archive',trash:'Trash'};
+const TT={todo:'To-do',profile:'Profile',notes:'Notes',fav:'Favorites',arch:'Archive',trash:'Trash'};
 let layers=[],tmr,dirtyF=0;
 const layer=f=>{layers.push(f);history.pushState(1,'')};
 const back=()=>history.back();
@@ -24,7 +24,7 @@ async function hash(p){const d=new TextEncoder().encode('np:'+p);if(window.crypt
 const mk=()=>({id:uid(),title:'',html:'',text:'',items:[],media:[],labels:[],color:0,pinned:0,fav:0,archived:0,trashed:0,created:Date.now(),updated:Date.now()});
 const save=n=>{n.updated=Date.now();return DB.put(n)};
 async function load(){st.notes=(await DB.all()).map(n=>({text:txt(n.html),items:[],media:[],labels:[],...n}));const lim=Date.now()-30*864e5;for(const n of st.notes.filter(n=>n.trashed&&n.trashed<lim))await DB.del(n.id);st.notes=st.notes.filter(n=>!(n.trashed&&n.trashed<lim));render()}
-function vis(){const q=st.q.toLowerCase(),v=st.view;let a=st.notes.filter(n=>v=='trash'?n.trashed:!n.trashed&&(v=='arch'?n.archived:v=='fav'?n.fav&&!n.archived:v.startsWith('l:')?n.labels.includes(v.slice(2)):!n.archived));
+function vis(){const q=st.q.toLowerCase(),v=st.view;let a=st.notes.filter(n=>v=='trash'?n.trashed:!n.trashed&&(v=='arch'?n.archived:v=='fav'?n.fav&&!n.archived:v=='todo'?n.items.length&&!n.archived:v.startsWith('l:')?n.labels.includes(v.slice(2)):!n.archived));
  if(q)a=a.filter(n=>(n.title+' '+n.text+' '+n.items.map(i=>i.t).join(' ')+' '+n.labels.join(' ')).toLowerCase().includes(q));
  const s=S.get('sort','new');a.sort((x,y)=>(y.pinned-x.pinned)||(s=='az'?(x.title||x.text).localeCompare(y.title||y.text):s=='old'?x.updated-y.updated:y.updated-x.updated));return a}
 const A=(a,i,t,on)=>`<button data-a="${a}" title="${t}" aria-label="${t}" class="${on?'on':''}">${ic(i)}</button>`;
@@ -38,7 +38,9 @@ function render(){renderNav();const a=vis(),v=st.view,lay=S.get('layout','grid')
  $('#vt').innerHTML=`<h2>${esc(v.startsWith('l:')?v.slice(2):TT[v])}</h2>${v=='trash'&&a.length?'<button class="btn" id="emptyT">Empty trash</button>':''}`;
  $('#grid').className='grid '+lay;$('#grid').innerHTML=a.map(card).join('');
  $('#empty').textContent=a.length?'':st.q?'No notes match your search.':v=='trash'?'Trash is empty. Deleted notes stay here for 30 days.':v=='arch'?'Archived notes appear here.':v=='fav'?'Star a note to find it here.':'No notes yet. Tap + to write your first one.';
- $('#saveBtn').classList.toggle('on',v=='fav')}
+ $$('#bnav [data-b]').forEach(b=>b.classList.toggle('on',b.dataset.b==v));const nm=S.get('name','')||'Me',ini=nm.trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase();$('#bav').textContent=ini;
+ const pf=v=='profile';$('#prof').hidden=!pf;$('#grid').hidden=pf;$('#empty').hidden=pf;$('#fabWrap').hidden=pf;
+ if(pf){const live=st.notes.filter(n=>!n.trashed);$('#prof').innerHTML=`<div class="pcard"><span class="av big">${esc(ini)}</span><input id="pname" value="${esc(S.get('name',''))}" placeholder="Your name" maxlength="40"><div class="pst"><div><b>${live.filter(n=>!n.archived).length}</b><span>Notes</span></div><div><b>${live.filter(n=>n.items.length&&!n.archived).length}</b><span>To-do</span></div><div><b>${live.filter(n=>n.fav&&!n.archived).length}</b><span>Saved</span></div></div></div><div class="plist"><button class="nav" data-p="set">${ic('settings')}<span>Settings</span></button><button class="nav" data-p="arch">${ic('archive')}<span>Archive</span></button><button class="nav" data-p="trash">${ic('trash')}<span>Trash</span></button></div>`}}
 async function act(id,a){const n=st.notes.find(x=>x.id==id);if(!n)return;
  if(a=='purge'){if(!await ask('Delete this note forever?',[],'Delete'))return;await DB.del(id);st.notes=st.notes.filter(x=>x!==n);return render()}
  if(a=='pin')n.pinned=n.pinned?0:1;if(a=='fav')n.fav=n.fav?0:1;if(a=='arch'){n.archived=n.archived?0:1;toast(n.archived?'Archived':'Moved to notes')}
@@ -65,7 +67,7 @@ function newNote(k){const n=mk();if(k=='check')n.items.push({t:'',d:0});
 function attach(b,m){st.cur.media.push({id:uid(),kind:'audio',mime:m,blob:b,at:Date.now()});renderMedia();dirty()}
 
 /* prefs & lock */
-function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.theme=t;document.documentElement.style.setProperty('--fs',S.get('fs',16)+'px');$('meta[name=theme-color]').content=t=='dark'?'#0e1014':'#f3f4f7';$$('#thm button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));$('#fsz').value=S.get('fs',16);$('#pinOff').hidden=!S.get('pin')}
+function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.theme=t;document.documentElement.style.setProperty('--fs',S.get('fs',16)+'px');$('meta[name=theme-color]').content=t=='dark'?'#1f1f1f':'#f3f4f7';$$('#thm button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));$('#fsz').value=S.get('fs',16);$('#pinOff').hidden=!S.get('pin')}
 
 (async()=>{
  $$('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));prefs();Ed.init();Draw.init();Rec.init();
@@ -75,7 +77,10 @@ function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.
  $('#fab').onclick=()=>fab(!$('#fabWrap').classList.contains('open'));$('#fabBg').onclick=()=>fab(0);
  $('#fabMenu').onclick=e=>{const b=e.target.closest('[data-f]');if(b){fab(0);newNote(b.dataset.f)}};
  $('#q').oninput=e=>{st.q=e.target.value;render()};
- $('#saveBtn').onclick=()=>{st.view=st.view=='fav'?'notes':'fav';render();$('main').scrollTop=0};
+ $('#bnav').onclick=e=>{const b=e.target.closest('[data-b]');if(!b)return;st.view=b.dataset.b;render();$('main').scrollTop=0};
+ $('#menuBtn').onclick=()=>openSide();
+ $('#prof').onchange=e=>{if(e.target.id=='pname'){S.set('name',e.target.value.trim());render()}};
+ $('#prof').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;if(b.dataset.p=='set')$('#setBtn').click();else{st.view=b.dataset.p;render()}};
  window.openSide=()=>{$('#side').classList.add('open');$('#scrim').classList.add('on');layer(()=>{$('#side').classList.remove('open');$('#scrim').classList.remove('on')})};
  $('#scrim').onclick=back;
  $('#side').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;st.view=b.dataset.v;if($('#side').classList.contains('open'))back();render();$('main').scrollTop=0};
@@ -103,8 +108,19 @@ function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.
  $('#bkImp').onclick=()=>$('#bkIn').click();
  $('#bkIn').onchange=async e=>{try{const c=await restore(await e.target.files[0].text());await load();toast(`Imported ${c} notes`)}catch(x){toast('That file is not a Notepad backup')}e.target.value=''};
  $('#lf').onsubmit=async e=>{e.preventDefault();if(await hash($('#lp').value)==S.get('pin')){$('#lock').classList.remove('on');$('#lp').value='';$('#le').textContent=''}else $('#le').textContent='Wrong PIN. Try again.'};
- let sx=0,sy=0;document.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
- document.addEventListener('touchend',e=>{if(innerWidth>=900)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx)*.6)return;const o=$('#side').classList.contains('open');if(o&&dx<0)back();else if(!o&&dx>0&&!layers.length)openSide()},{passive:true});
+ /* finger-following sidebar swipe */
+ const side=$('#side'),scr=$('#scrim');let sx=0,sy=0,dr=0,w=0,o0=0,lx=0,lt=0,vx=0;
+ const setP=p=>{side.style.transform=`translateX(${(p-1)*100}%)`;scr.style.opacity=p};
+ const clr=()=>{side.classList.remove('drag');side.style.transform='';scr.classList.remove('drag');scr.style.opacity=''};
+ document.addEventListener('touchstart',e=>{if(innerWidth>=900)return;const t=e.touches[0];sx=lx=t.clientX;sy=t.clientY;lt=e.timeStamp;vx=0;dr=0;o0=side.classList.contains('open');w=side.offsetWidth},{passive:true});
+ document.addEventListener('touchmove',e=>{if(innerWidth>=900||dr<0)return;const t=e.touches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+  if(!dr){if(Math.abs(dx)<10&&Math.abs(dy)<10)return;if(Math.abs(dy)>Math.abs(dx)||(o0?dx>0:(dx<0||layers.length||!$('#ed').matches(':not(.on)')))){dr=-1;return}dr=1;side.classList.add('drag');scr.classList.add('drag','on')}
+  const dt=e.timeStamp-lt;if(dt>0)vx=(t.clientX-lx)/dt;lx=t.clientX;lt=e.timeStamp;
+  setP(Math.min(1,Math.max(0,(o0?w+dx:dx)/w)))},{passive:true});
+ document.addEventListener('touchend',e=>{if(dr!=1){dr=0;return}dr=0;const dx=e.changedTouches[0].clientX-sx,p=Math.min(1,Math.max(0,(o0?w+dx:dx)/w));
+  const open=vx>.4?1:vx<-.4?0:p>.5;clr();
+  if(open){if(!o0)openSide();else side.classList.add('open'),scr.classList.add('on')}
+  else{if(o0){side.classList.remove('open');scr.classList.remove('on');back();navigator.vibrate&&navigator.vibrate(18)}else scr.classList.remove('on')}},{passive:true});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&st.cur&&dirtyF)commit()});
  if(S.get('pin'))$('#lock').classList.add('on');
  await DB.open();navigator.storage&&navigator.storage.persist&&navigator.storage.persist();await load()
