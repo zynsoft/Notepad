@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e1014"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>Notepad</title></head><body>
+<div id="app">
+<aside id="side"><div class="brand"><i class="logo"></i>Notepad</div><nav id="nav"></nav><div class="sec">Labels</div><nav id="labels"></nav><div class="grow"></div><button class="nav" id="setBtn"><i data-ic="settings"></i><span>Settings</span></button></aside>
+<div id="scrim"></div>
+<main>
+<header class="top"><button class="ib" id="menuBtn" data-ic="menu" aria-label="Menu"></button><input id="q" type="search" placeholder="Search notes" autocomplete="off"><button class="ib" id="layoutBtn" aria-label="Toggle layout"></button><select id="sort" aria-label="Sort notes"><option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></header>
+<div class="vt" id="vt"></div><div class="grid" id="grid"></div><div id="empty"></div>
+</main>
+</div>
+<div id="fabBg"></div>
+<div id="fabWrap"><div id="fabMenu"></div><button id="fab" data-ic="plus" aria-label="Create note"></button></div>
+
+<div class="sheet" id="ed"><div class="panel">
+<div class="eh"><button class="ib" id="edBack" data-ic="back" aria-label="Back"></button><span class="grow" id="ss"></span><button class="ib" id="bp" data-ic="pin" title="Pin"></button><button class="ib" id="bf" data-ic="star" title="Favorite"></button><button class="ib" id="bc" data-ic="palette" title="Color"></button><button class="ib" id="bm" data-ic="more" title="More"></button></div>
+<div id="tb"></div>
+<div class="ec"><input id="ti" placeholder="Title" maxlength="200" autocomplete="off"><div id="body" contenteditable="true" data-ph="Start writing…" spellcheck="true"></div><div id="cl"></div><div id="media"></div><div class="lab" id="labs"><input id="labIn" placeholder="Add label" maxlength="30"></div></div>
+<div class="ef"><span id="stats"></span><span id="dt"></span></div></div></div>
+<input type="file" id="imgIn" accept="image/*" multiple hidden>
+<div id="imgbar"><button class="tb" data-d="-15" title="Smaller">−</button><button class="tb" data-d="15" title="Larger">+</button><button class="tb" data-d="0" title="Remove">✕</button></div>
+
+<div class="sheet" id="draw"><div class="panel">
+<div class="eh"><button class="ib" id="dX" data-ic="close" aria-label="Close"></button><span class="grow">Drawing</span><button class="btn pri" id="dSave">Save</button></div>
+<div class="dw"><canvas id="cv"></canvas></div>
+<div class="dt"><span id="dcol"></span><select id="dsz" aria-label="Brush size"><option value="2">Fine</option><option value="4" selected>Medium</option><option value="10">Thick</option><option value="22">Bold</option></select><button class="btn" id="der">Eraser</button><button class="btn" id="dun">Undo</button><button class="btn" id="dre">Redo</button><button class="btn" id="dcl">Clear</button></div>
+</div></div>
+
+<div class="modal" id="rec"><div class="box"><h3>Voice note</h3><div class="timer" id="rt">00:00</div><p class="err" id="rmsg"></p>
+<div class="row c"><button class="btn pri" id="rmain">Record</button><button class="btn" id="rstop" hidden>Stop</button></div>
+<div id="rdone" hidden><audio id="rpv" controls></audio><div class="row"><button class="btn" id="rdis">Discard</button><button class="btn pri" id="ratt">Attach</button></div></div>
+<button class="btn" id="rx">Close</button></div></div>
+
+<div class="modal" id="set"><div class="box"><div class="bh"><h3>Settings</h3><button class="ib" id="setX" data-ic="close" aria-label="Close"></button></div>
+<div class="srow"><span>Theme</span><div class="seg" id="thm"><button data-t="dark">Dark</button><button data-t="light">Light</button></div></div>
+<div class="srow"><span>Text size</span><input type="range" id="fsz" min="14" max="22" step="1"></div>
+<div class="srow"><span>App lock</span><div class="row"><button class="btn" id="pinSet">Set PIN</button><button class="btn" id="pinOff">Remove</button></div></div>
+<div class="srow"><span>Backup</span><div class="row"><button class="btn" id="bkExp">Export</button><button class="btn" id="bkImp">Import</button></div></div>
+<input type="file" id="bkIn" accept=".json,application/json" hidden>
+<p class="hint">All notes stay on this device. Nothing is uploaded.</p></div></div>
+
+<div class="modal solid" id="lock"><form class="box" id="lf"><i class="logo big"></i><h3>Notepad is locked</h3><input id="lp" type="password" inputmode="numeric" placeholder="Enter PIN" autocomplete="off"><p class="err" id="le"></p><button class="btn pri">Unlock</button></form></div>
+<div id="toast"></div>
+<script src="storage.js"></script><script src="editor.js"></script><script src="drawing.js"></script><script src="audio.js"></script><script src="app.js"></script>
+</body></html>
