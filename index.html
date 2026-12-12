@@ -13,11 +13,13 @@
 <nav id="bnav"><button data-b="notes" aria-label="Home"><i data-ic="home"></i></button><button data-b="todo" aria-label="To-do list"><i data-ic="todo"></i></button><button data-b="fav" aria-label="Saved"><i data-ic="bookmark"></i></button><button data-b="profile" aria-label="Profile"><span class="av" id="bav"></span></button></nav>
 
 <div class="sheet" id="ed"><div class="panel">
-<div class="eh"><button class="ib" id="edBack" data-ic="back" aria-label="Back"></button><span class="grow" id="ss"></span><button class="ib" id="bp" data-ic="pin" title="Pin"></button><button class="ib" id="bf" data-ic="star" title="Favorite"></button><button class="ib" id="bc" data-ic="palette" title="Color"></button><button class="ib" id="bm" data-ic="more" title="More"></button></div>
+<div class="eh"><button class="ib" id="edBack" data-ic="back" aria-label="Back"></button><span class="grow" id="ss"></span><span class="grow eht" id="eht"></span><button class="ib" id="bp" data-ic="pin" title="Pin"></button><button class="ib" id="bf" data-ic="star" title="Favorite"></button><button class="ib" id="bc" data-ic="palette" title="Color"></button><button class="ib" id="bm" data-ic="more" title="More"></button></div>
 <div id="tb"></div>
-<div class="ec"><input id="ti" placeholder="Title" maxlength="200" autocomplete="off"><div id="body" contenteditable="true" data-ph="Note something down…" spellcheck="true"></div><div id="cl"></div><div id="media"></div></div>
+<div class="ec"><div id="ltile"></div><input id="ti" placeholder="Title" maxlength="200" autocomplete="off"><div id="lprog"></div><div id="body" contenteditable="true" data-ph="Note something down…" spellcheck="true"></div><div id="cl"></div><div id="media"></div></div>
+<div id="lbar"><button data-l="sort"><i data-ic="sort"></i><span>Sort</span></button><button data-l="color"><i data-ic="palette"></i><span>Color</span></button><button data-l="share"><i data-ic="share"></i><span>Share</span></button><button data-l="arch"><i data-ic="archive"></i><span>Archive</span></button><button data-l="del" class="dng"><i data-ic="trash"></i><span>Delete</span></button></div>
 <div class="lab" id="labs"><input id="labIn" placeholder="Add label (optional)" maxlength="30"></div>
 </div></div>
+<input type="date" id="dp" tabindex="-1" aria-hidden="true">
 <input type="file" id="imgIn" accept="image/*" multiple hidden>
 <div id="imgbar"><button class="tb" data-d="-15" title="Smaller">−</button><button class="tb" data-d="15" title="Larger">+</button><button class="tb" data-d="0" title="Remove">✕</button></div>
 
