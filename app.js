@@ -40,7 +40,7 @@ function renderNav(){const live=st.notes.filter(n=>!n.trashed),cn={notes:live.fi
  $('#labels').innerHTML=L.map(l=>`<button class="nav ${st.view=='l:'+l?'act':''}" data-v="l:${esc(l)}">${ic('tag')}<span>${esc(l)}</span><em class="cnt">${live.filter(n=>n.labels.includes(l)).length}</em></button>`).join('')||'<p class="hint">Add labels inside a note.</p>'}
 function render(){renderNav();const a=vis(),v=st.view,lay=S.get('layout','grid');
  $('#vt').innerHTML=v=='notes'?`<h2 class="hello">Welcome back</h2><button class="fbtn" id="fltBtn" aria-label="Sort and layout">${ic('filter')}</button>`:`<h2>${esc(v.startsWith('l:')?v.slice(2):TT[v])}</h2>${v=='trash'&&a.length?'<button class="btn" id="emptyT">Empty trash</button>':''}`;
- $('#grid').className='grid '+lay+(v=='trash'?' tr':'');const cN=()=>{if(lay=='list')return 1;const w=$('main').clientWidth-(innerWidth>=900?48:36),m=innerWidth>=900?230:150;return Math.max(1,Math.floor((w+14)/(m+14)))},est=n=>90+(n.title?Math.ceil(n.title.length/16)*22:0)+Math.min(4,Math.ceil(n.text.length/24))*16+Math.min(6,n.items.length)*20+(n.labels.length?30:0)+(/<img/.test(n.html)?140:0);
+ $('#grid').className='grid '+lay+(v=='trash'?' tr':'');const cN=()=>{if(lay=='list')return 1;const w=$('main').clientWidth-(innerWidth>=900?48:28),m=innerWidth>=900?230:150;return Math.max(1,Math.floor((w+10)/(m+10)))},est=n=>90+(n.title?Math.ceil(n.title.length/16)*22:0)+Math.min(4,Math.ceil(n.text.length/24))*16+Math.min(6,n.items.length)*20+(n.labels.length?30:0)+(/<img/.test(n.html)?140:0);
  const k=cN(),cols=Array.from({length:k},()=>({h:0,s:''}));st._cols=k;a.forEach(n=>{let c=cols[0];for(const x of cols)if(x.h<c.h)c=x;c.s+=card(n);c.h+=est(n)});$('#grid').innerHTML=cols.map(c=>`<div class="gc">${c.s}</div>`).join('');
  $('#empty').textContent=a.length?'':st.q?'No notes match your search.':v=='trash'?'Trash is empty. Deleted notes stay here for 30 days.':v=='arch'?'Archived notes appear here.':v=='fav'?'Star a note to find it here.':v=='pin'?'Pin a note to keep it here.':v=='todo'?'No checklists yet. Tap + and choose List.':'No notes yet. Tap + to write your first one.';
  $$('#bnav [data-b]').forEach(b=>b.classList.toggle('on',b.dataset.b==v));const nm=S.get('name','')||'Me',ini=nm.trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase();$('#bav').textContent=ini;$('#sav').textContent=ini;$('#sfn').textContent=S.get('name','')||'Local Notes';
@@ -85,8 +85,8 @@ function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.
 (async()=>{
  $$('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));prefs();Ed.init();Draw.init();Rec.init();
  const F=[['image','Image'],['draw','Drawing'],['mic','Audio'],['check','List'],['text','Text']];
- $('#fabMenu').innerHTML=F.map(([k,l],i)=>`<button data-f="${k}" style="--i:${4-i}"><span>${l}</span><b>${ic(k)}</b></button>`).join('');
- const fab=o=>{$('#fabWrap').classList.toggle('open',o);$('#fabBg').classList.toggle('on',o)};
+ $('#fabMenu').innerHTML=F.map(([k,l],i)=>`<button data-f="${k}" style="--d:${4-i}"><b>${ic(k)}</b><span>${l}</span></button>`).join('');
+ const fab=o=>{$('#fabWrap').classList.toggle('open',o);$('#fabBg').classList.toggle('on',o);$('#fab').setAttribute('aria-expanded',!!o);o&&navigator.vibrate&&navigator.vibrate(8)};
  const PG=['notes','todo','fav','profile'];
  const go=(v,dir)=>{if(v==st.view)return;const m=$('main');if(dir==null)dir=PG.indexOf(v)>PG.indexOf(st.view)?1:-1;st.view=v;render();m.scrollTop=0;m.style.setProperty('--sx',dir*36+'px');m.classList.remove('sl');void m.offsetWidth;m.classList.add('sl');clearTimeout(m._s);m._s=setTimeout(()=>m.classList.remove('sl'),280)};
  $('#fab').onclick=()=>fab(!$('#fabWrap').classList.contains('open'));$('#fabBg').onclick=()=>fab(0);
@@ -158,7 +158,7 @@ function prefs(){const t=S.get('theme','dark');document.documentElement.dataset.
  let px=0,py=0,pok=0;
  document.addEventListener('touchstart',e=>{pok=0;if(e.touches.length!=1)return;const t=e.touches[0];px=t.clientX;py=t.clientY;pok=!layers.length&&!$('#ed').classList.contains('on')&&!side.classList.contains('open')&&!$('.pop')&&!$('#fabWrap').classList.contains('open')&&!e.target.closest('input,textarea,[contenteditable],.modal,.sheet,#bnav')},{passive:true});
  document.addEventListener('touchend',e=>{if(!pok)return;pok=0;const t=e.changedTouches[0],dx=t.clientX-px,dy=t.clientY-py,i=PG.indexOf(st.view);if(i<0||Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.6)return;if(dx<0){if(i<PG.length-1)go(PG[i+1],1)}else if(i>0)go(PG[i-1],-1)},{passive:true});
- let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(st.view!='profile'&&$('#grid')&&st._cols!=undefined){const w=$('main').clientWidth-(innerWidth>=900?48:36),m=innerWidth>=900?230:150,k=S.get('layout','grid')=='list'?1:Math.max(1,Math.floor((w+14)/(m+14)));if(k!=st._cols)render()}},150)});
+ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(st.view!='profile'&&$('#grid')&&st._cols!=undefined){const w=$('main').clientWidth-(innerWidth>=900?48:28),m=innerWidth>=900?230:150,k=S.get('layout','grid')=='list'?1:Math.max(1,Math.floor((w+10)/(m+10)));if(k!=st._cols)render()}},150)});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&st.cur&&dirtyF)commit()});
  if(S.get('pin'))$('#lock').classList.add('on');
  await DB.open();navigator.storage&&navigator.storage.persist&&navigator.storage.persist();await load()
