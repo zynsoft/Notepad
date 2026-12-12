@@ -399,7 +399,10 @@ body.selecting .lmore{pointer-events:none;opacity:.35}
 
 /* rectangular cards with small corners; tall boxes in grid and checklists */
 .grid .card,.grid .card.lcard,.grid .card.lrow,.grid .lnew{border-radius:8px!important}
-.grid:not(.list) .card{min-height:220px}
-.grid:not(.list) .lnew{min-height:220px}
 .grid .card.lcard{display:flex;flex-direction:column}
 .grid .card.lcard .lup{margin-top:auto}
+
+/* default card colour (dark theme): #1F1F1F, thin edge so it shows on the same-colour page */
+:root:not([data-theme=light]){--n0:#1f1f1f;--cb:#343434;--cs:none}
+:root:not([data-theme=light]) .grid .card::before{display:none}
+:root:not([data-theme=light]) .grid .card.lcard.def{background:#1f1f1f;border:1px solid #343434}
