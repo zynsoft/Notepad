@@ -406,3 +406,17 @@ body.selecting .lmore{pointer-events:none;opacity:.35}
 :root:not([data-theme=light]){--n0:#1f1f1f;--cb:#343434;--cs:none}
 :root:not([data-theme=light]) .grid .card::before{display:none}
 :root:not([data-theme=light]) .grid .card.lcard.def{background:#1f1f1f;border:1px solid #343434}
+
+/* note backgrounds */
+.bgL{--tx:#17181c;--mu:#474b55;--ln:rgba(0,0,0,.2);--rs:rgba(255,255,255,.7);--ac:#2f4fc4;--tgb:rgba(255,255,255,.65);--tgl:rgba(0,0,0,.12)}
+.bgD{--tx:#fff;--mu:#e0e3ea;--ln:rgba(255,255,255,.22);--rs:rgba(0,0,0,.4);--tgb:rgba(0,0,0,.4);--tgl:rgba(255,255,255,.15)}
+.card.hasbg,#ed.hasbg .panel{color:var(--tx)}
+.grid .card.hasbg::before{display:none!important}
+#ed.hasbg #lbar{background:transparent!important}
+#ed.hasbg input,#ed.hasbg #body{color:var(--tx)}
+.swatches{display:flex;justify-content:space-between;gap:6px}
+.swatches button{width:36px;height:36px;border-radius:50%;border:2px solid var(--ln)}
+.bgs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.bgs button{aspect-ratio:9/16;border-radius:8px;background-size:cover;background-position:center;border:1px solid var(--ln)}
+.swatches button.on,.bgs button.on{outline:3px solid var(--ac);outline-offset:1px}
+@media print{#printArea .pbg{position:fixed;inset:0;z-index:-1}#printArea.hasbg{color:var(--tx)}}
