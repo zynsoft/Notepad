@@ -1,4 +1,5 @@
 const P={moon:'M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z',sun:'M12 16a4 4 0 100-8 4 4 0 000 8zM12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4',sort:'M8 5v14M8 19l-3.5-3.5M8 19l3.5-3.5M16 19V5M16 5l-3.5 3.5M16 5l3.5 3.5',share:'M18 8a3 3 0 100-6 3 3 0 000 6zM6 15a3 3 0 100-6 3 3 0 000 6zM18 22a3 3 0 100-6 3 3 0 000 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4',chev:'M9 6l6 6-6 6',cal:'M5 6h14v14H5zM5 10.5h14M9 3.5v4M15 3.5v4',grip:'M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01',menu2:'M5 9h14M8 15h8',quote:'M9 7H6a1 1 0 00-1 1v4a1 1 0 001 1h3v1a3 3 0 01-3 3M19 7h-3a1 1 0 00-1 1v4a1 1 0 001 1h3v1a3 3 0 01-3 3',wave:'M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4',filter:'M4 7h16M7 12h10M10 17h4',home:'M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 01-.5.5h-5v-6h-6v6H4a.5.5 0 01-.5-.5z',todo:'M10 6.5h10M10 12h10M10 17.5h10M3.5 6.5l1.5 1.5 2.5-3M3.5 12l1.5 1.5 2.5-3M3.5 17.5l1.5 1.5 2.5-3',search:'M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4.2-4.2',bookmark:'M7.56 3.3H16.44A2.56 2.56 0 0 1 19 5.86V19.9Q19 20.9 18.2 20.2L12 15.3L5.8 20.2Q5 20.9 5 19.9V5.86A2.56 2.56 0 0 1 7.56 3.3Z',menu:'M4 6h16M4 12h16M4 18h16',grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',list:'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01',plus:'M12 5v14M5 12h14',pin:'M12 17v5M9 3h6l-1 7 3 3H7l3-3z',archive:'M3 5h18v4H3zM5 9v10h14V9M10 13h4',trash:'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',restore:'M3 12a9 9 0 109-9M3 4v5h5',more:'M12 5h.01M12 12h.01M12 19h.01',back:'M15 5l-7 7 7 7',image:'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01',draw:'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3',mic:'M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4',check:'M4 5h4v4H4zM4 15h4v4H4zM12 7h8M12 17h8',text:'M5 6V4h14v2M12 4v16M9 20h6',palette:'M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 004-4c0-5-4.5-10-9-10zM8 11h.01M12 8h.01M16 11h.01',settings:'M12 15a3 3 0 100-6 3 3 0 000 6zM19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z',close:'M6 6l12 12M18 6L6 18',note:'M6 3h9l4 4v14H6zM9 12h7M9 16h7',tag:'M3 12V3h9l9 9-9 9z',up:'M6 15l6-6 6 6',down:'M6 9l6 6 6-6',link:'M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1',table:'M4 5h16v14H4zM4 10h16M4 15h16M10 5v14',al:'M4 6h16M4 10h10M4 14h16M4 18h10',ac:'M4 6h16M7 10h10M4 14h16M7 18h10',ar:'M4 6h16M10 10h10M4 14h16M10 18h10',aj:'M4 6h16M4 10h16M4 14h16M4 18h16',clear:'M5 5l14 14M9 4h10M13 4l-4 16M7 20h6'};
+P.undo='M9 14L4 9l5-5M4 9h10.5a5.5 5.5 0 010 11H11';P.redo='M15 14l5-5-5-5M20 9H9.5a5.5 5.5 0 000 11H13';
 const ic=n=>n=='bookmark'?`<svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="${P[n]}"/></svg>`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n]}"/></svg>`;
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -14,12 +15,22 @@ const back=()=>history.back();
 addEventListener('popstate',()=>{const f=layers.pop();f&&f()});
 addEventListener('keydown',e=>{if(e.key=='Escape'&&layers.length)back()});
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200)}
-function ask(title,fields=[],ok='OK'){return new Promise(res=>{const d=document.createElement('div');d.className='modal on';
- d.innerHTML=`<form class="box"><h3>${esc(title)}</h3>${fields.map((f,i)=>`<input placeholder="${esc(f.ph)}" type="${f.type||'text'}" value="${esc(f.val||'')}" ${f.num?'inputmode="numeric"':''}>`).join('')}<div class="row"><button type="button" class="btn" data-x>Cancel</button><button class="btn pri">${ok}</button></div></form>`;
- document.body.append(d);let done=0;const fin=v=>{if(done)return;done=1;d.remove();res(v)};layer(()=>fin(null));
+function ask(title,fields=[],ok='OK',o={}){return new Promise(res=>{
+ const del=/delete|empty|trash/i.test(ok),rs=/restore/i.test(ok),ico=o.icon||(del?'trash':rs?'restore':''),dng=o.danger!=null?o.danger:del;
+ const d=document.createElement('div');d.className='modal on sheetm';
+ d.innerHTML=`<form class="box cfm"><div class="grab"><i></i></div>${ico&&!fields.length?`<div class="sico${dng?' dng':''}">${ic(ico)}</div>`:''}<h3>${esc(title)}</h3>${o.desc?`<p class="sdesc">${esc(o.desc)}</p>`:''}${fields.map((f,i)=>`<input placeholder="${esc(f.ph)}" type="${f.type||'text'}" value="${esc(f.val||'')}" ${f.num?'inputmode="numeric"':''}>`).join('')}<div class="row"><button class="btn pri${dng?' dng':''}">${ok}</button><button type="button" class="btn" data-x>Cancel</button></div></form>`;
+ document.body.append(d);let done=0;const vv=window.visualViewport,kb=()=>d.style.setProperty('--kb',Math.max(0,innerHeight-vv.height-vv.offsetTop)+'px');
+ if(vv&&fields.length){vv.addEventListener('resize',kb);vv.addEventListener('scroll',kb)}
+ const box=d.querySelector('.cfm');void d.offsetWidth;requestAnimationFrame(()=>d.classList.add('in'));
+ const fin=v=>{if(done)return;done=1;vv&&(vv.removeEventListener('resize',kb),vv.removeEventListener('scroll',kb));box.style.transition='';box.style.transform='';d.classList.remove('in');setTimeout(()=>d.remove(),360);res(v)};layer(()=>fin(null));
  d.querySelector('[data-x]').onclick=back;d.onclick=e=>{if(e.target==d)back()};
  d.querySelector('form').onsubmit=e=>{e.preventDefault();fin([...d.querySelectorAll('input')].map(i=>i.value));back()};
- const i=d.querySelector('input');i&&i.focus()})}
+ const gr=d.querySelector('.grab');let y0=0,dy=0,t0=0,dr=0;
+ gr.addEventListener('pointerdown',e=>{dr=1;y0=e.clientY;dy=0;t0=e.timeStamp;gr.setPointerCapture(e.pointerId);box.style.transition='none'});
+ gr.addEventListener('pointermove',e=>{if(!dr)return;dy=Math.max(0,e.clientY-y0);box.style.transform=`translateY(${dy}px)`});
+ const end=e=>{if(!dr)return;dr=0;box.style.transition='';if(dy>90||dy/(e.timeStamp-t0||1)>.6)back();else box.style.transform=''};
+ gr.addEventListener('pointerup',end);gr.addEventListener('pointercancel',end);
+ const i=d.querySelector('input');i&&setTimeout(()=>i.focus(),300)})}
 function pop(a,items,cls=''){$('.pop')?.remove();const p=document.createElement('div');p.className='pop '+cls;p.innerHTML=items.map((it,i)=>`<button data-i="${i}" class="${it.c||''}" ${it.s?`style="${it.s}"`:''}>${it.l}</button>`).join('');document.body.append(p);const r=a.getBoundingClientRect();p.style.top=(r.bottom+6+p.offsetHeight>innerHeight-8&&r.top-6-p.offsetHeight>8?r.top-6-p.offsetHeight:Math.max(8,Math.min(r.bottom+6,innerHeight-p.offsetHeight-8)))+'px';p.style.left=Math.max(8,Math.min(r.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.onclick=e=>{const b=e.target.closest('button');if(b){p.remove();items[b.dataset.i].fn()}};setTimeout(()=>addEventListener('click',()=>p.remove(),{once:true}),0)}
 async function hash(p){const d=new TextEncoder().encode('np:'+p);if(window.crypto&&crypto.subtle){const h=await crypto.subtle.digest('SHA-256',d);return[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('')}let h=5381;for(const c of d)h=(h*33)^c;return'x'+(h>>>0)}
 
@@ -47,7 +58,9 @@ function render(){if(selLayer&&st._sv!==undefined&&st._sv!==st.view)selExit();st
  const pf=v=='profile';$('.top').hidden=pf;$('#vt').hidden=pf;$('main').classList.toggle('pf',pf);$('#prof').hidden=!pf;$('#grid').hidden=pf;$('#empty').hidden=pf;$('#fabWrap').hidden=pf;
  if(pf){const live=st.notes.filter(n=>!n.trashed);$('#prof').innerHTML=`<div class="pcard"><span class="av big">${esc(ini)}</span><input id="pname" value="${esc(S.get('name',''))}" placeholder="Your name" maxlength="40"><div class="pst"><div><b>${live.filter(n=>!n.archived).length}</b><span>Notes</span></div><div><b>${live.filter(n=>n.items.length&&!n.archived).length}</b><span>To-do</span></div><div><b>${live.filter(n=>n.fav&&!n.archived).length}</b><span>Saved</span></div></div></div><div class="plist"><button class="nav" data-p="set">${ic('settings')}<span>Settings</span></button><button class="nav" data-p="arch">${ic('archive')}<span>Archive</span></button><button class="nav" data-p="trash">${ic('trash')}<span>Trash</span></button></div>`}}
 async function act(id,a){const n=st.notes.find(x=>x.id==id);if(!n)return;
- if(a=='purge'){if(!await ask('Delete this note forever?',[],'Delete'))return;await DB.del(id);st.notes=st.notes.filter(x=>x!==n);return render()}
+ if(a=='purge'){if(!await ask('Delete forever?',[],'Delete forever',{desc:"This note will be permanently deleted. This can't be undone."}))return;await DB.del(id);st.notes=st.notes.filter(x=>x!==n);return render()}
+ if(a=='del'&&!await ask('Move to trash?',[],'Move to trash',{desc:'This note will move to Trash. You can restore it from there within 30 days.'}))return;
+ if(a=='rest'&&!await ask('Restore this note?',[],'Restore',{icon:'restore',danger:false,desc:'It will be moved back to your notes.'}))return;
  if(a=='pin')n.pinned=n.pinned?0:1;if(a=='fav'){n.fav=n.fav?0:1;toast(n.fav?'Saved':'Removed from saved')}if(a=='arch'){n.archived=n.archived?0:1;toast(n.archived?'Archived':'Moved to notes')}
  if(a=='del'){n.trashed=Date.now();toast('Moved to trash')}if(a=='rest'){n.trashed=0;toast('Restored')}
  await save(n);render()}
@@ -58,7 +71,7 @@ async function commit(n=st.cur){if(!n)return;dirtyF=0;n.title=$('#ti').value.tri
  const empty=!n.title&&!n.text&&!n.items.some(i=>i.t.trim())&&!n.media.length&&!/<img/.test(n.html);
  if(empty&&!st.notes.includes(n))return;if(!st.notes.includes(n))st.notes.push(n);
  await save(n);$('#ss').textContent='Saved';paint()}
-function paint(){const n=st.cur;if(!n)return;$('#ed .panel').style.background=`var(--n${n.color})`;$('#bp').classList.toggle('on',!!n.pinned);$('#bf').classList.toggle('on',!!n.fav)}
+function paint(){const n=st.cur;if(!n)return;$('#ed .panel').style.background=`var(--n${n.color})`;}
 function openEd(n,isNew,fn){st.cur=n;$('#ed').classList.toggle('lm',n.kind=='list'||!!(n.items.length&&!n.text&&!/<img/.test(n.html)));st.isNew=isNew;Ed.sel=null;const LM=$('#ed').classList.contains('lm');$('#eht').textContent=n.title||'New list';$('#ti').placeholder=LM?'List title':'Title';$('#ltile').innerHTML=ic('todo');$('#ti').value=n.title;$('#body').innerHTML=n.html;renderCL();renderMedia();renderLabels();paint();Ed.stats();$('#ss').textContent=isNew?'New note':'Saved';$('#ed').classList.add('on');$('.ec').scrollTop=0;layer(closeEd);fn&&fn()}
 function closeEd(){clearTimeout(tmr);const n=st.cur;$('#ed').classList.remove('on');$('#imgbar').classList.remove('on');if(!n)return;n.items=n.items.filter(i=>i.t.trim());const p=dirtyF?commit(n):Promise.resolve();st.cur=null;p.then(render)}
 const dK=d=>{const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(d+'T00:00:00')-t)/864e5)};
@@ -110,9 +123,9 @@ function selExit(){if(!selLayer&&!SEL.size)return;SEL.clear();selUpdate();if(sel
 function selToggle(id,force){if(!selLayer){selLayer=1;layer(()=>{selLayer=0;SEL.clear();selUpdate()})}
  if(force||!SEL.has(id))SEL.add(id);else SEL.delete(id);selUpdate();if(!SEL.size)selExit()}
 async function selAct(a){const ns=[...SEL].map(i=>st.notes.find(x=>x.id==i)).filter(Boolean),v=st.view,c=ns.length;if(!c)return;const pl=c>1?'notes':'note';
- if(a=='del'){if(v=='trash'){if(!await ask(`Delete ${c} ${pl} forever?`,[],'Delete'))return;for(const n of ns)await DB.del(n.id);st.notes=st.notes.filter(x=>!ns.includes(x))}
-  else{for(const n of ns){n.trashed=Date.now();await save(n)}toast(`${c} ${pl} moved to trash`)}}
- else if(a=='arch'){if(v=='trash'){for(const n of ns){n.trashed=0;await save(n)}toast('Restored')}
+ if(a=='del'){if(v=='trash'){if(!await ask(`Delete ${c} ${pl} forever?`,[],'Delete forever',{desc:"They will be permanently deleted. This can't be undone."}))return;for(const n of ns)await DB.del(n.id);st.notes=st.notes.filter(x=>!ns.includes(x))}
+  else{if(!await ask(`Move ${c} ${pl} to trash?`,[],'Move to trash',{desc:'You can restore them from Trash within 30 days.'}))return;for(const n of ns){n.trashed=Date.now();await save(n)}toast(`${c} ${pl} moved to trash`)}}
+ else if(a=='arch'){if(v=='trash'){if(!await ask(`Restore ${c} ${pl}?`,[],'Restore',{icon:'restore',danger:false,desc:'They will be moved back to your notes.'}))return;for(const n of ns){n.trashed=0;await save(n)}toast('Restored')}
   else{const to=v=='arch'?0:1;for(const n of ns){n.archived=to;await save(n)}toast(to?'Archived':'Moved to notes')}}
  else if(a=='fav'){const to=ns.every(n=>n.fav)?0:1;for(const n of ns){n.fav=to;await save(n)}toast(to?'Saved':'Removed from saved')}
  selExit();render()}
@@ -124,12 +137,23 @@ async function selAct(a){const ns=[...SEL].map(i=>st.notes.find(x=>x.id==i)).fil
  g.addEventListener('contextmenu',e=>{if(e.target.closest('.card'))e.preventDefault()});
  $('#selBack').onclick=selExit;$('#selFav').onclick=()=>selAct('fav');$('#selArch').onclick=()=>selAct('arch');$('#selDel').onclick=()=>selAct('del');
 })();
- $('#vt').onclick=async e=>{const fb=e.target.closest('#fltBtn');if(fb){const s=S.get('sort','new'),l=S.get('layout','grid'),m=(on,t)=>(on?'✓ ':'    ')+t;return pop(fb,[{l:m(s=='new','Newest first'),fn:()=>{S.set('sort','new');render()}},{l:m(s=='old','Oldest first'),fn:()=>{S.set('sort','old');render()}},{l:m(s=='az','A to Z'),fn:()=>{S.set('sort','az');render()}},{l:m(l=='grid','Grid view'),fn:()=>{S.set('layout','grid');render()}},{l:m(l=='list','List view'),fn:()=>{S.set('layout','list');render()}}])}if(e.target.id=='emptyT'&&await ask('Empty trash?',[],'Empty')){for(const n of st.notes.filter(n=>n.trashed))await DB.del(n.id);st.notes=st.notes.filter(n=>!n.trashed);render()}};
+ $('#vt').onclick=async e=>{const fb=e.target.closest('#fltBtn');if(fb){const s=S.get('sort','new'),l=S.get('layout','grid'),m=(on,t)=>(on?'✓ ':'    ')+t;return pop(fb,[{l:m(s=='new','Newest first'),fn:()=>{S.set('sort','new');render()}},{l:m(s=='old','Oldest first'),fn:()=>{S.set('sort','old');render()}},{l:m(s=='az','A to Z'),fn:()=>{S.set('sort','az');render()}},{l:m(l=='grid','Grid view'),fn:()=>{S.set('layout','grid');render()}},{l:m(l=='list','List view'),fn:()=>{S.set('layout','list');render()}}])}if(e.target.id=='emptyT'&&await ask('Empty trash?',[],'Empty trash',{desc:"Every note in Trash will be permanently deleted. This can't be undone."})){for(const n of st.notes.filter(n=>n.trashed))await DB.del(n.id);st.notes=st.notes.filter(n=>!n.trashed);render()}};
  $('#edBack').onclick=back;$('#ti').oninput=()=>{$('#eht').textContent=$('#ti').value||'New list';dirty()};
- $('#bp').onclick=()=>{st.cur.pinned=st.cur.pinned?0:1;paint();dirty()};
- $('#bf').onclick=()=>{st.cur.fav=st.cur.fav?0:1;paint();dirty()};
- $('#bc').onclick=e=>pop(e.currentTarget,[0,1,2,3,4,5,6].map(i=>({l:'',s:`background:var(--n${i})`,fn:()=>{st.cur.color=i;paint();dirty()}})),'pal');
- $('#bm').onclick=e=>{const n=st.cur;pop(e.currentTarget,[{l:n.archived?'Unarchive':'Archive',fn:()=>{n.archived=n.archived?0:1;dirtyF=1;toast(n.archived?'Archived':'Unarchived');back()}},{l:'Export as TXT',fn:()=>exp('txt')},{l:'Export as HTML',fn:()=>exp('html')},{l:'Delete',c:'dng',fn:()=>{n.trashed=Date.now();dirtyF=1;toast('Moved to trash');back()}}])};
+ const PAL=()=>[0,1,2,3,4,5,6].map(i=>({l:'',s:`background:var(--n${i})`,fn:()=>{st.cur.color=i;paint();dirty()}}));
+ const I=(k,t)=>ic(k)+'<span>'+t+'</span>';
+ $('#bm').onclick=e=>{const n=st.cur,a=e.currentTarget;pop(a,[
+  {l:I('pin',n.pinned?'Unpin note':'Pin note'),c:n.pinned?'on':'',fn:()=>{n.pinned=n.pinned?0:1;paint();dirty();toast(n.pinned?'Pinned':'Unpinned')}},
+  {l:I('bookmark',n.fav?'Remove from saved':'Save note'),c:n.fav?'on':'',fn:()=>{n.fav=n.fav?0:1;paint();dirty();toast(n.fav?'Saved':'Removed from saved')}},
+  {l:I('palette','Change color'),fn:()=>pop(a,PAL(),'pal')},
+  {l:I('archive',n.archived?'Unarchive':'Archive'),fn:()=>{n.archived=n.archived?0:1;dirtyF=1;toast(n.archived?'Archived':'Unarchived');back()}},
+  {l:I('text','Export as TXT'),fn:()=>exp('txt')},
+  {l:I('link','Export as HTML'),fn:()=>exp('html')},
+  {l:I('trash','Delete'),c:'dng',fn:async()=>{if(!await ask('Move to trash?',[],'Move to trash',{desc:'This note will move to Trash. You can restore it from there within 30 days.'}))return;n.trashed=Date.now();dirtyF=1;toast('Moved to trash');setTimeout(back,80)}}])};
+ const ur=c=>{if(document.activeElement&&document.activeElement.id=='ti')document.execCommand(c);else Ed.exec(c)};
+ $('#bu').onclick=()=>ur('undo');$('#br').onclick=()=>ur('redo');
+ ['bu','br','bs'].forEach(k=>$('#'+k).addEventListener('mousedown',e=>e.preventDefault()));
+ $('#bs').onclick=()=>{const n=st.cur,ti=$('#ti').value.trim(),body=txt($('#body').innerHTML),text=(ti?ti+'\n\n':'')+body;if(!ti&&!body)return toast('Nothing to share yet');
+  if(navigator.share)navigator.share({title:ti||'Note',text}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(text).then(()=>toast('Copied to clipboard'));else toast('Sharing is not supported here')};
  $('#cl').addEventListener('input',e=>{const t=e.target;if(t.dataset.t!=null){st.cur.items[t.dataset.t].t=t.value;prog();Ed.stats();dirty()}});
  $('#cl').addEventListener('change',e=>{const t=e.target;if(t.dataset.k!=null){st.cur.items[t.dataset.k].d=t.checked?1:0;t.closest('.ci').classList.toggle('d',t.checked);prog();dirty()}});
  $('#cl').addEventListener('keydown',e=>{if(e.key!='Enter')return;const t=e.target,n=st.cur;e.preventDefault();if(t.id=='newi'){if(t.value.trim()){const v=t.value.trim();t.value='';n.items.push({t:v,d:0});renderCL();$('#newi').focus();dirty()}}else if(t.dataset.t!=null){const i=+t.dataset.t+1;n.items.splice(i,0,{t:'',d:0});renderCL();$$('.ct')[i].focus();dirty()}});
@@ -151,7 +175,7 @@ async function selAct(a){const ns=[...SEL].map(i=>st.notes.find(x=>x.id==i)).fil
   else if(k=='share'){const t=(n.title?n.title+'\n':'')+n.items.filter(i=>i.t.trim()).map(i=>(i.d?'✓ ':'○ ')+i.t).join('\n');if(navigator.share)navigator.share({title:n.title||'List',text:t}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('List copied'))}
   else if(k=='arch'){n.archived=n.archived?0:1;dirtyF=1;toast(n.archived?'Archived':'Unarchived');back()}
   else if(k=='del'){n.trashed=Date.now();dirtyF=1;toast('Moved to trash');back()}};
- $('#media').onclick=async e=>{const b=e.target.closest('[data-d]');if(b&&await ask('Delete this recording?',[],'Delete')){st.cur.media.splice(+b.dataset.d,1);renderMedia();dirty()}};
+ $('#media').onclick=async e=>{const b=e.target.closest('[data-d]');if(b&&await ask('Delete this recording?',[],'Delete',{desc:"This can't be undone."})){st.cur.media.splice(+b.dataset.d,1);renderMedia();dirty()}};
  $('#labs').onclick=e=>{const b=e.target.closest('[data-r]');if(b){st.cur.labels.splice(+b.dataset.r,1);renderLabels();dirty()}};
  $('#labIn').onkeydown=e=>{if(e.key=='Enter'){const v=e.target.value.trim();if(v&&!st.cur.labels.includes(v)){st.cur.labels.push(v);renderLabels();dirty()}e.target.value=''}};
  $('#setBtn').onclick=()=>{if($('#side').classList.contains('open'))back();$('#set').classList.add('on');layer(()=>$('#set').classList.remove('on'))};
