@@ -226,3 +226,13 @@ main.sl #vt,main.sl #grid,main.sl #empty,main.sl #prof{animation-name:slf;animat
 #side .nav.act .cnt,[data-theme=dark] #side .nav.act .cnt{background:var(--ac);color:var(--on)}
 .sapp .on,[data-theme=dark] .sapp .on{background:var(--ac);color:var(--on);box-shadow:none}
 .sfoot{background:var(--sf);border:1px solid var(--ln)}
+
+/* ===== v3: real column gap + invisible-FAB-box fix ===== */
+/* an old rule set column-gap:0!important, which overrode the flex gap */
+.grid,.grid.list{column-gap:14px!important;row-gap:0!important;gap:0 14px!important}
+.gc{row-gap:14px}
+/* the hidden FAB menu box was covering the right side and swallowing scroll touches */
+#fabWrap{pointer-events:none}
+#fab{pointer-events:auto}
+.open #fabMenu,.open #fabMenu button{pointer-events:auto}
+#fabMenu{visibility:hidden}.open #fabMenu{visibility:visible}
