@@ -367,3 +367,32 @@ body.selecting .lmore{pointer-events:none;opacity:.35}
 .lplus{width:56px;height:56px;border-radius:50%;background:var(--acs);color:var(--ac);display:grid;place-items:center}.lplus svg{width:26px;height:26px}
 .lnew b{font-size:1.02em;font-weight:700}.lnew em{font-style:normal;font-size:.8em;color:var(--mu);line-height:1.35}
 .lcard .lup{font-size:.74em;gap:6px}.lcard .lup span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+
+/* list view: text left, small thumbnail right */
+.grid .card.lrow{display:flex;align-items:center;gap:14px;min-height:80px;padding:12px 16px;border-radius:16px}
+.grid .card.lrow .lmain{flex:1;min-width:0}
+.grid .card.lrow h3{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 0 6px}
+.grid .card.lrow .when{color:var(--mu);font-size:.82em}
+.grid .card.lrow img{width:56px;height:56px;flex:none;margin:0;object-fit:cover;border-radius:8px;border:1px solid var(--ln);aspect-ratio:1}
+/* dialogs: both buttons on one line */
+.cfm{gap:10px}.cfm .sico{width:46px;height:46px;margin-top:0}.cfm .sico svg{width:22px;height:22px}
+.cfm .row{flex-direction:row-reverse;flex-wrap:nowrap}.cfm .row .btn{flex:1;min-width:0;height:46px;border-radius:14px}
+/* tables */
+#body caption{font-weight:700;padding:6px;text-align:center}
+#body td.csel{background:var(--acs);outline:2px solid var(--ac);outline-offset:-2px}
+#tblbar{display:flex;flex:none;gap:6px;padding:8px 10px;overflow-x:auto;border-top:1px solid var(--ln)}
+#tblbar[hidden]{display:none}
+#tblbar button{white-space:nowrap;padding:8px 12px;border-radius:10px;background:var(--rs);font-size:.88em}
+#tblbar button.on{background:var(--ac);color:var(--bg)}
+#printArea{display:none}
+@media print{
+ @page{margin:14mm}
+ html,body{height:auto!important;overflow:visible!important;position:static!important;background:#fff!important;color:#111!important}
+ body>*:not(#printArea){display:none!important}
+ #printArea{display:block;color:#111;font:16px/1.5 sans-serif;overflow-wrap:anywhere;white-space:pre-wrap;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ #printArea h1{margin:0 0 12px}#printArea img{max-width:100%;break-inside:avoid}
+ #printArea table{border-collapse:collapse;width:100%}#printArea td{border:1px solid #888;padding:6px}#printArea tr{break-inside:avoid}
+ #printArea caption{font-weight:700;padding:6px}
+ #printArea blockquote{border-left:3px solid #888;padding-left:12px}#printArea pre,#printArea code{font-family:monospace;background:#f2f2f2;white-space:pre-wrap}
+ #printArea ul.todo{list-style:none;padding:0}#printArea ul.todo li::before{content:"☐ "}#printArea ul.todo li[data-done]::before{content:"☑ "}
+}

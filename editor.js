@@ -1,5 +1,6 @@
 const Ed={sel:null,img:null,
 init(){
+ Tbl.init();
  const L=[['bold','<b>B</b>','Bold'],['italic','<i>I</i>','Italic'],['underline','<u>U</u>','Underline'],['strikeThrough','<s>S</s>','Strikethrough'],0,['insertUnorderedList','list','Bullet list'],['insertOrderedList','1.','Numbered list'],['checklist','check','Checklist'],0,['justifyLeft','al','Align left'],['justifyCenter','ac','Center'],['justifyRight','ar','Align right'],['justifyFull','aj','Justify'],0,['link','link','Link'],['image','image','Image'],['table','table','Table'],['quote','”','Quote'],['code','&lt;/&gt;','Code'],['hr','—','Divider'],['clear','clear','Clear formatting']];
  $('#tb').innerHTML=`<button type="button" class="tsel" data-m="font"><span>Default</span>${ic('chev')}</button><button type="button" class="tsel" data-m="size"><span>16</span>${ic('chev')}</button><button type="button" class="tsel" data-m="style"><span>Body</span>${ic('chev')}</button><label class="tb" title="Text color"><input type="color" id="tc" value="#8fb0ff"><b class="ta">A</b></label><i class="sp"></i>`+L.map(b=>b?`<button type="button" class="tb" data-c="${b[0]}" title="${b[2]}">${P[b[1]]?ic(b[1]):b[1]}</button>`:'<i class="sp"></i>').join('');
  $('#tb').addEventListener('mousedown',e=>{if(e.target.closest('button'))e.preventDefault()});
@@ -17,7 +18,7 @@ exec(c,v){$('#body').focus();const s=getSelection();if(this.sel){s.removeAllRang
 async cmd(c){
  if(c=='link'){const r=await ask('Add link',[{ph:'https://…',type:'url'}],'Add');if(r&&r[0]){const u=/^\w+:/.test(r[0])?r[0]:'https://'+r[0];this.sel&&!this.sel.collapsed?this.exec('createLink',u):this.exec('insertHTML',`<a href="${esc(u)}">${esc(u)}</a>&nbsp;`)}}
  else if(c=='image')$('#imgIn').click();
- else if(c=='table'){const r=await ask('Insert table',[{ph:'Rows',val:'3',num:1},{ph:'Columns',val:'3',num:1}],'Insert');if(r){const R=Math.min(+r[0]||3,20),C=Math.min(+r[1]||3,8);this.exec('insertHTML','<table>'+`<tr>${'<td><br></td>'.repeat(C)}</tr>`.repeat(R)+'</table><p><br></p>')}}
+ else if(c=='table'){const r=await ask('Insert table',[{ph:'Rows',val:'3',num:1},{ph:'Columns',val:'3',num:1},{ph:'Table title (optional)'}],'Insert');if(r){const R=Math.min(+r[0]||3,20),C=Math.min(+r[1]||3,8);this.exec('insertHTML','<table>'+(r[2]?`<caption>${esc(r[2])}</caption>`:'')+`<tr>${'<td><br></td>'.repeat(C)}</tr>`.repeat(R)+'</table><p><br></p>')}}
  else if(c=='quote')this.exec('formatBlock','<blockquote>');
  else if(c=='code'){const t=this.sel?this.sel.toString():'';t?this.exec('insertHTML',`<code>${esc(t)}</code>&nbsp;`):this.exec('formatBlock','<pre>')}
  else if(c=='hr')this.exec('insertHorizontalRule');
@@ -52,3 +53,34 @@ shrink(f){return new Promise(ok=>{const u=URL.createObjectURL(f),i=new Image();i
 imgTap(e){const bar=$('#imgbar'),t=e.target;if(t.tagName!='IMG'){bar.classList.remove('on');return}this.img=t;const r=t.getBoundingClientRect();bar.style.top=Math.max(8,r.top+8)+'px';bar.style.left=Math.max(8,Math.min(r.left+8,innerWidth-130))+'px';bar.classList.add('on')},
 size(d){const i=this.img;if(!i)return;if(!d){i.remove();$('#imgbar').classList.remove('on')}else i.style.width=Math.max(10,Math.min(100,(parseInt(i.style.width)||100)+d))+'%';this.stats();dirty()},
 stats(){return;const n=st.cur;if(!n)return;const t=($('#body').innerText+' '+n.items.map(i=>i.t).join(' ')).trim(),w=t?t.split(/\s+/).length:0;$('#stats').textContent=`${w} words · ${t.length} characters · ${w?Math.max(1,Math.round(w/200)):0} min read`}};
+
+const Tbl={t:null,cell:null,picking:0,picks:[],
+init(){const bar=document.createElement('div');bar.id='tblbar';bar.hidden=true;
+ bar.innerHTML=[['pick','Select cells'],['merge','Merge'],['split','Split'],['title','Title'],['x','✕']].map(([k,l])=>`<button type="button" data-k="${k}">${l}</button>`).join('');
+ $('#lbar').before(bar);this.bar=bar;
+ bar.onmousedown=e=>e.preventDefault();
+ bar.onclick=e=>{const k=e.target.dataset.k;if(k)this[k]()};
+ $('#body').addEventListener('mousedown',e=>{if(this.picking&&e.target.closest('td'))e.preventDefault()});
+ $('#body').addEventListener('click',e=>{const td=e.target.closest('td'),t=e.target.closest('table');
+  if(!t)return this.hide();if(this.t!==t)this.clear();this.t=t;bar.hidden=false;if(!td)return;this.cell=td;
+  if(this.picking){if(this.picks.length>1)this.clear(1);this.picks.push(td);this.paint()}})},
+clear(keep){this.t&&this.t.querySelectorAll('.csel').forEach(c=>c.removeAttribute('class'));this.picks=[];if(!keep){this.picking=0;this.bar&&this.bar.querySelector('[data-k=pick]').classList.remove('on')}},
+hide(){this.clear();if(this.bar)this.bar.hidden=true;this.t=this.cell=null},
+x(){this.hide()},
+pick(){const on=!this.picking;this.clear();this.picking=on;this.bar.querySelector('[data-k=pick]').classList.toggle('on',on);if(on){document.activeElement.blur();toast('Tap the first cell, then the last cell')}},
+map(){const g=[],pos=new Map();[...this.t.rows].forEach((tr,r)=>{g[r]=g[r]||[];let c=0;for(const td of tr.cells){while(g[r][c])c++;pos.set(td,[r,c]);for(let y=0;y<td.rowSpan;y++)for(let x=0;x<td.colSpan;x++){g[r+y]=g[r+y]||[];g[r+y][c+x]=td}c+=td.colSpan}});return{g,pos}},
+area(){const{g,pos}=this.map();let[r1,c1]=pos.get(this.picks[0]),r2=r1,c2=c1,grow=true;const set=new Set(this.picks);
+ while(grow){grow=false;for(const td of set){const[r,c]=pos.get(td),b=r+td.rowSpan-1,d=c+td.colSpan-1;if(r<r1||c<c1||b>r2||d>c2){r1=Math.min(r1,r);c1=Math.min(c1,c);r2=Math.max(r2,b);c2=Math.max(c2,d);grow=true}}
+  for(let r=r1;r<=r2;r++)for(let c=c1;c<=c2;c++){const td=g[r]&&g[r][c];if(td&&!set.has(td)){set.add(td);grow=true}}}
+ return{set,r1,c1,r2,c2,first:g[r1][c1]}},
+paint(){this.t.querySelectorAll('.csel').forEach(c=>c.removeAttribute('class'));this.area().set.forEach(c=>c.className='csel')},
+merge(){if(this.picks.length<2)return toast('Select cells first');const{set,r1,c1,r2,c2,first}=this.area();
+ const html=[first,...[...set].filter(c=>c!==first)].map(c=>c.innerHTML).filter(h=>h.replace(/<br>/g,'').trim()).join('<br>');
+ set.forEach(c=>{if(c!==first)c.remove()});first.innerHTML=html||'<br>';first.rowSpan=r2-r1+1;first.colSpan=c2-c1+1;this.cell=first;this.clear();dirty()},
+split(){const td=this.cell;if(!td||!td.isConnected||(td.colSpan<2&&td.rowSpan<2))return toast('Tap a merged cell first');
+ const{g,pos}=this.map(),[r,c]=pos.get(td),h=td.rowSpan,w=td.colSpan;td.rowSpan=td.colSpan=1;
+ for(let y=r;y<r+h;y++){const tr=this.t.rows[y];const ref=[...tr.cells].find(x=>x!==td&&pos.has(x)&&pos.get(x)[1]>c)||null;const before=y==r?td.nextSibling:ref;
+  for(let x=0;x<w-(y==r?1:0);x++){const e=document.createElement('td');e.innerHTML='<br>';tr.insertBefore(e,before)}}
+ this.clear();dirty()},
+async title(){const t=this.t;if(!t)return;const cap=t.caption,r=await ask('Table title',[{ph:'Title',val:cap?cap.textContent:''}],'Save');if(!r)return;
+ if(r[0])(t.caption||t.createCaption()).textContent=r[0];else t.deleteCaption();dirty()}};
