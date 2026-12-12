@@ -190,3 +190,39 @@ main{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 [data-theme=dark] .sapp .on{background:linear-gradient(135deg,#2f6bff,#3a4fe0);color:#fff}
 .sfoot{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;margin-top:6px;border-radius:16px;background:var(--rs);border:1px solid var(--ln);text-align:left}
 .sfoot .av{width:38px;height:38px;font-size:.9em;flex:none}.sfoot .st{display:flex;flex-direction:column;min-width:0;line-height:1.25}.sfoot b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sfoot small{color:var(--mu);font-size:.76em}
+
+
+/* ===== v2: roomier cards, smooth scroll, neutral menu ===== */
+/* spacing: more air between and inside cards */
+@media(max-width:899px){main{padding:0 18px calc(130px + env(safe-area-inset-bottom))}}
+.grid,.grid.list{gap:14px}
+.gc{gap:14px}
+.card{padding:16px 18px 15px;border-radius:22px}
+.card img{width:calc(100% + 36px);margin:-16px -18px 14px;max-height:200px}
+.chd{margin-bottom:10px;font-size:.76em}
+.card h3{font-size:1.06em;line-height:1.28;margin-bottom:6px}
+.card p{font-size:.88em;line-height:1.5;-webkit-line-clamp:4}
+.card .cl li,.card li{font-size:.88em;line-height:1.5;padding-top:1px;padding-bottom:1px}
+.ctags{margin-top:12px;gap:6px}.ctag{font-size:.72em;padding:4px 11px}
+.top{padding-bottom:18px}
+.vt{margin:8px 0 20px}
+
+/* smooth scroll: no content-visibility (it caused layout jumps / sticking), lock horizontal pan */
+.card{content-visibility:visible!important;contain-intrinsic-size:none!important;contain:layout paint;transition:none}
+.card:hover{transform:none}
+main{touch-action:pan-y;overflow-x:hidden;overflow-x:clip;overscroll-behavior:none;scroll-behavior:auto;-webkit-overflow-scrolling:touch;will-change:scroll-position}
+.grid,.gc{touch-action:pan-y;max-width:100%}
+.card img{background:var(--rs);aspect-ratio:16/10;height:auto}
+main.sl #vt,main.sl #grid,main.sl #empty,main.sl #prof{animation-name:slf;animation-duration:.2s}
+@keyframes slf{from{opacity:0}to{opacity:1}}
+
+/* menu: same neutral surface as home (no full blue) */
+#side,[data-theme=dark] #side{background:var(--bg);border-right:1px solid var(--ln);color:var(--tx)}
+[data-theme=dark] #side{--tx:#e9ecf2;--mu:#8d95a6;--rs:#282828;--ln:#3a3a3a}
+.slogo,[data-theme=dark] .slogo{background:var(--acs);color:var(--ac);box-shadow:none;border:1px solid var(--ln)}
+[data-theme=dark] .bt .bn{color:var(--ac)}
+#side .nav:hover{background:var(--rs)}
+#side .nav.act,[data-theme=dark] #side .nav.act{background:var(--acs);color:var(--ac);box-shadow:none}
+#side .nav.act .cnt,[data-theme=dark] #side .nav.act .cnt{background:var(--ac);color:var(--on)}
+.sapp .on,[data-theme=dark] .sapp .on{background:var(--ac);color:var(--on);box-shadow:none}
+.sfoot{background:var(--sf);border:1px solid var(--ln)}
