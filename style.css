@@ -276,3 +276,21 @@ main.sl #vt,main.sl #grid,main.sl #empty,main.sl #prof{animation-name:slf;animat
 .open #fabMenu button:active{transform:scale(.96);transition-delay:0s;transition-duration:.12s}
 #fabMenu b{width:auto;height:auto;background:none;border:0;border-radius:0;color:var(--pi);display:grid;place-items:center}#fabMenu b svg{width:22px;height:22px}
 #fabMenu span{background:none;border:0;padding:0;border-radius:0;font-size:.97em;font-weight:500;color:var(--pt);letter-spacing:.01em}
+
+
+/* ===== v5: save icon + long-press selection ===== */
+.card{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;transition:transform .16s ease}
+.card img{pointer-events:none;-webkit-user-drag:none}
+.acts svg{width:17px;height:17px}
+.ib.on svg,.acts .on svg{color:var(--ac)}
+.selbar{gap:4px;align-items:center;padding-left:0;padding-right:0}
+.selbar .ib{width:44px;height:44px;border-radius:50%;color:var(--tx)}
+.selbar .ib:active{background:var(--rs)}
+.selbar .ib.on{color:var(--ac)}
+#selN{flex:1;font-size:1.12em;font-weight:600;padding-left:6px;color:var(--tx)}
+body.selecting .top:not(.selbar){display:none!important}
+body.selecting #fabWrap,body.selecting .acts{display:none!important}
+.card.sel{transform:scale(.965);box-shadow:inset 0 0 0 2px var(--ac),var(--cs)}
+.card.sel::after{content:"";position:absolute;top:10px;right:10px;width:22px;height:22px;border-radius:50%;z-index:2;background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101828' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+[data-theme=light] .card.sel::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.card.sel .chd svg{opacity:0}
