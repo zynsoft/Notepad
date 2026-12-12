@@ -329,3 +329,41 @@ body.selecting #fabWrap,body.selecting .acts{display:none!important}
 .pop .on{color:var(--ac)}
 .pop{animation:popIn .18s cubic-bezier(.2,.9,.3,1.1);transform-origin:top right}
 @keyframes popIn{from{opacity:0;transform:scale(.92) translateY(-4px)}to{opacity:1;transform:none}}
+
+
+/* ===== v7: stable toolbar, inline checklist, checklist cards ===== */
+@media(max-width:899px){#tb{height:50px;flex:none;box-sizing:border-box;overflow-y:hidden;overflow-x:auto;touch-action:pan-x;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}}
+.eh{flex:none}
+.tb{height:36px}
+.tb.on{background:var(--acs);color:var(--ac)}
+.tsel{height:36px;padding:0 8px 0 12px;border-radius:10px;background:var(--rs);display:flex;align-items:center;gap:4px;flex:none;font-size:.9em;white-space:nowrap}
+.tsel span{max-width:88px;overflow:hidden;text-overflow:ellipsis}
+.tsel svg{width:15px;height:15px;opacity:.7;transform:rotate(90deg)}
+.tsel:active{background:var(--ln)}
+#body ul.todo{list-style:none;padding-left:0;margin:6px 0}
+#body ul.todo>li{position:relative;padding:4px 0 4px 34px;min-height:28px}
+#body ul.todo>li::before{content:"";position:absolute;left:2px;top:6px;width:20px;height:20px;box-sizing:border-box;border:2px solid var(--mu);border-radius:7px;transition:background .15s,border-color .15s}
+#body ul.todo>li[data-done]{color:var(--mu);text-decoration:line-through}
+#body ul.todo>li[data-done]::before{border-color:var(--ac);background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101828' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+[data-theme=light] #body ul.todo>li[data-done]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+
+/* checklist cards */
+.lt0{--lb:#1f2b4f;--la:#7ea4ff}.lt1{--lb:#1b3526;--la:#5fd488}.lt2{--lb:#3c2d19;--la:#f2a54a}.lt3{--lb:#2f2346;--la:#b98cf5}.lt4{--lb:#3e2231;--la:#ff7fa3}
+[data-theme=light] .lt0{--lb:#dce4ff;--la:#1f5df0}[data-theme=light] .lt1{--lb:#d8f1dc;--la:#1b8f2e}[data-theme=light] .lt2{--lb:#fde2c2;--la:#d9831f}[data-theme=light] .lt3{--lb:#e8dafb;--la:#8b49c9}[data-theme=light] .lt4{--lb:#fbd4de;--la:#e8456b}
+.card.lcard{background:var(--lb);border:0;box-shadow:none;padding:16px 16px 14px;border-radius:26px}
+.card.lcard::before{display:none!important}
+.lcard .lhd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px}
+.lico{width:38px;height:38px;color:var(--la);display:block}.lico svg{width:100%;height:100%;display:block}
+.lmore{width:34px;height:34px;margin:-6px -8px 0 0;border-radius:50%;display:grid;place-items:center;color:var(--tx)}
+.lmore svg{width:20px;height:20px}.lmore:active{background:rgba(127,127,127,.22)}
+.lcard h3{font-size:1.16em;font-weight:800;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em;word-break:break-word}
+.lcard .lcnt{font-size:.9em;color:var(--mu);margin:0 0 10px;display:block;-webkit-line-clamp:unset}
+.lcard .lbr{height:7px;border-radius:7px;background:rgba(127,127,127,.22);background:color-mix(in srgb,var(--la) 24%,transparent);overflow:hidden;margin-bottom:13px}
+.lcard .lbr i{display:block;height:100%;border-radius:7px;background:var(--la);transition:width .45s cubic-bezier(.2,.9,.3,1)}
+.lcard .lup{display:flex;align-items:center;gap:7px;font-size:.78em;opacity:.85}.lcard .lup svg{width:15px;height:15px;flex:none}
+body.selecting .lmore{pointer-events:none;opacity:.35}
+.lnew{width:100%;min-height:158px;border:2px dashed var(--ln);border-radius:26px;padding:22px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:var(--tx);background:transparent;transition:background .15s,transform .12s}
+.lnew:active{transform:scale(.97);background:var(--rs)}
+.lplus{width:56px;height:56px;border-radius:50%;background:var(--acs);color:var(--ac);display:grid;place-items:center}.lplus svg{width:26px;height:26px}
+.lnew b{font-size:1.02em;font-weight:700}.lnew em{font-style:normal;font-size:.8em;color:var(--mu);line-height:1.35}
+.lcard .lup{font-size:.74em;gap:6px}.lcard .lup span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
